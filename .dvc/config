@@ -1,0 +1,9 @@
+[core]
+    remote = mylocal
+['remote "myremote"']
+    url = ../%TEMP%dvcstore
+['remote "mygdrive"']
+    url = gdrive://1rIOwRCVBdn9epfj3xcmIgLACrtEAgAkx/dvcstore
+    gdrive_acknowledge_abuse = true
+['remote "mylocal"']
+    url = D:/dvc-remote
